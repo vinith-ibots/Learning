@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>html basics</title>
+        <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/256/143/143655.png">
+        <style>
+            body{
+                background-color:bisque;
+            }
+            a{
+                color:seagreen;
+                text-decoration:none;
+            }
+            a:hover{
+                color:green;
+            }
+            a:visited{
+                color:seagreen;
+            }
+            a:active{
+                color:lawngreen;
+            }
+            .bgimg{
+             background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ_I-oBx_k-ULBnF2OWqv3zBniEcbi3pw4OzAaGnewjw&s');
+             background-repeat: no-repeat;
+             background-size:100% 100%;
+             color: aliceblue ;
+            }
+            table,th,td{
+                border:2px solid black;
+            }
+            div{
+                margin: 30px;
+                padding:40px;
+                background-color:blue;
+                color:beige;
+                border:2px solid red;
+            }
+            .class{
+                color:hotpink;
+                background-color: black;
+                border: 2px solid white;
+                margin:0px;
+                padding:0px;
+            }
+            #flowers{
+                background-color: beige;
+                color:black;
+                text-align: center;
+                font-size: 24px;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-variant: small-caps;
+                margin:20px;
+                padding:30px;
+                border:2px solid green;
+            }
+            #contact{
+                text-align:center;
+                border-top:2px solid black;
+
+            }
+            .button{
+                border:1px solid dimgray;
+                background-color: white;
+                color:black;
+                padding:20px;
+                text-align:center;
+                border-radius:60px;
+            }
+            .button:hover{
+                color:blue;
+                background-color:violet;
+            }
+            *{box-sizing: border-box;}
+            .flex{
+                background-color: black;
+                color: aliceblue;
+            }
+            section{
+                display: flex;
+            }
+            nav{
+                flex:1;
+                color:red;
+                padding:20px;
+            }
+            *{box-sizing: border-box;
+            }
+            .flex{
+                background-color: black;
+                color:aliceblue;
+            }
+            .flex h2{
+                text-align:center;
+            }
+            section nav{
+                flex:1;
+                color:red;
+            }
+            article{
+                flex:4;
+                color:greenyellow;
+
+            }
+
+        </style>
+    </head>
+        <h1>HTML BASICS</h1>
+        <h2>Html heading tags</h2>
+        <p>A paragraph always starts on a new line, and is usually a block of text.<br>
+            Browsers automatically add some white space (a margin) before and after a paragraph.
+        </p>
+        <a href="#contact">contact me</a>
+        <h3>click google </h3>
+        <a href="https://www.google.com/" target="_blank">google</a><br>
+        <a href="#flowers">Flowers</a>
+        <h4>natural image</h4>
+        <img src="https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=612x612&w=0&k=20&c=A63koPKaCyIwQWOTFBRWXj_PwCrR4cEoOw2S9Q7yVl8=" alt="natural image" width="200px" height="100px" usemap="#naturalimg">
+        <h5>Html Attributes</h5>
+        <p style="color: blueviolet; font-size:26px;">HTML attributes provide additional information about HTML elements.</p>
+        <h6>Title Attribute</h6>
+        <p title="example for tittle attribute">The title attribute defines some extra information about an element.</p>
+        <hr>
+        <pre>
+            this is an example for pre-formatted text tag
+            
+            it includes spacing and gaps:
+        </pre>
+        <hr>
+        <h3>HTML Styles</h3>
+        <p style="background-color: black ; color:white ; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-size: 30px; text-align: center;">example for html styles</p>
+        <hr>
+        <h3>Text Formatting</h3>
+        <p><b>In html basic this is an example for bold text formatting</b></p>
+        <p><strong>This is used for important text</strong></p>
+        <p>This i tag is used for <i>alternate voice</i></p>
+        <p>this<sub> subscript </sub>is helps text appear half below from normal</p>
+        <p>this <sup>superscript</sup>is helps text appear half above from normal</p>
+        <p> ins is used to define <ins>inserted text</ins> in document</p>
+        <p> mark tag is used to <mark>Highlight text</mark></p>
+        <p> del tag is used for <del>deleted text </del>in document</p>
+        <hr>
+        <h3>Html quotations</h3>
+        <blockquote cite="https://www.worldwildlife.org/">
+            <q>In all things of nature, there is something of the marvelous</q>
+        </blockquote>
+        <p><q>Happiness is when what you think, what you say, and what you do are in harmony</q>.by <cite>Mahatma Gandhi</cite></p>
+        <p><abbr title="Indian Space Research Organization">ISRO </abbr>aims to conduct the first operational SSLV launch in December 2026.</p>
+        <bdo dir="rtl">i was learning html basics</bdo>
+        <!-- <p>this is comment</p> -->
+        <p>this is an <!--not-->example for comment tag</p>
+        <h3>Html colors</h3>
+        <p>example for html colors:</p>
+        <p style="background-color:blueviolet; color:white ;"> heading elements define document hierarchy and structure,<br>
+             so you should keep tags in sequential order without skipping levels</p>
+        <h3>working with  RGB color</h3>
+        <p style="color:rgb(244,133,55)"> worked example using RGB color</p>
+        <p style="background-color:rgba(244,133,55,0.5);">worked example using RGBA color</p>
+        <h3>working with HEX color</h3>
+        <p style="color:#332178">worked example using HEX color</p>
+        <p style="color:#33217850">worked example using HEXA color</p>
+        <P>working with HSL color</P>
+        <p style="color:hsl(240,68%,70%)"> example using HSL color</p><br>
+        <h2 style="background-color:purple ; color: antiquewhite;"><center>worked on 28/11/26</center></h2><br>
+        <map name="naturalimg">
+            <area shape="rect" coords="30,40,180,50" alt="mountain" href="https://www.britannica.com/science/mountain-landform">
+        </map>
+        <h2>BACKGROUND IMAGE</h2>
+        <P class="bgimg">A mountain is a large natural elevation of a planet's surface that rises steeply above surrounding<br>
+             land and is higher than a hill. While there is no single universal height threshold,<br>
+              definitions commonly require elevations of at least 1,000 feet (300 meters) or 2,000 feet (610 meters) above surrounding terrain.
+        </P>
+        <h3>exapmple for picture element</h3>
+        <picture>
+            <source media="(min-width: 1024px)" srcset="https://media.istockphoto.com/id/105813631/photo/white-lilies-in-a-garden.jpg?s=612x612&w=0&k=20&c=SBfeASSnl7yhZMoi-WShzk3KBT2XBV_iVnW3GfTW5RM=">
+            <source media="(min-width: 768px)" srcset="https://t3.ftcdn.net/jpg/07/13/99/74/360_F_713997458_Jt7TouQ8CdgH58E06xoYFhweWbXiLoCy.jpg">
+            <source media="(min-width: 425px)" srcset="https://media.istockphoto.com/id/512009411/photo/red-hibiscus-flower.jpg?s=612x612&w=0&k=20&c=CydcxkYM3JPA0wJ2yQFIsGUILJTjoDFC-e352bABwII=">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lotus_flower_%28978659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="lotus" width="auto" height="auto" >
+        </picture>
+        <table style="width:100%">
+            <tr>
+                <th>Education</th>
+                <th>Grade</th>
+                <th>Passed out year</th>
+            </tr>
+            <tr>
+                <td>college:M.I.E.T Engineering college</td>
+                <td>8.2 CGPA</td>
+                <td>2026</td>
+            </tr>
+            <tr>
+                <td>HSC: Karthic vidyalaya matric hr sec school</td>
+                <td>68 %</td>
+                <td>2022</td>
+            </tr>
+            <tr>
+                <td>SSLC: Little Flower Matric School</td>
+                <td>82 %</td>
+                <td>2020</td>
+            </tr>
+        </table>
+        <h3>projects</h3>
+        <ul>
+            <li>AI Cybersecurity Log Anomaly Detector</li>
+            <li>AI English Tutor</li>
+            <li>AI Based Intelligent Code Review System</li>
+            <li>Resume To Job Maker</li>
+        </ul>
+        <dl>
+            <dt>AI Cybersecurity Log Anomaly Detector</dt>
+            <dd>developed an AI Cybersecurity Log Anomaly Detector to detect HDFS log and also alert when it detect anamoly </dd>
+            <dt>AI English Tutor</dt>
+            <dd>developed an AI English Tutor to improve speaking and writing skills</dd>
+        </dl>
+        <h3>example for in-line element</h3>
+        <p> this example explain about the <span style="color: brown";>in line element </span> to style some part of the <span style="color:darkgoldenrod">text</span></p>
+        <div>
+            <h2>example of div tag</h2>
+            <p>used as an container and also used for group sections of a web page together</p>
+        </div>
+        <div class="class">
+            <p>The class attribute is most often used to point to a class name in a style sheet.<br>
+                 It can also be used by JavaScript to access and manipulate elements with the specific class name.<br>
+                Multiple HTML elements can share the same class.</p>
+        </div>
+        <div id="flowers">
+        <h2 >flowers</h2>
+        <p>Flowers (also called blossoms or blooms) are the reproductive structures of flowering plants (angiosperms).<br>
+            They enable seed production through pollination and fertilization, while also serving human culinary, medicinal, decorative, and symbolic roles.
+        </p>
+        </div>
+        <address id="contact">
+            contact:<br>
+            VINITH.S<br>
+            vinithsakkaravarthi01@gmail.com<br>
+            8903021295
+        </address><br>
+        <h2 style="background-color:purple ; color: antiquewhite;"><center>worked on 29/11/26</center></h2><br>
+        <button class="button">Contact Me!</button>
+        <br>
+        <iframe src="https://www.youtube.com/embed/FYErehuSuuw?si=ij0j6PfpftuOfJBa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <hr>
+        <h3><center>HTML Layout</center></h3>
+        <div class="flex">
+        <h2 >CSS Layout Flexbox</h2>
+        <section>
+            <nav>
+                <ol>
+                    <li>description</li>
+                    <li>syntax</li>
+                    <li>code</li>
+                </ol>
+            </nav>
+            <article>
+            <h3 >Flexbox</h3>
+            <p>CSS Flexbox (Flexible Box Layout) is a one-dimensional web layout model used to arrange, align, and distribute space among items inside a container.<br>
+                To use it, you apply display: flex; <br>
+                to a parent element (the flex container),<br>
+                which automatically turns its direct children into flex items.</p>
+            </article>
+            </section>
+        </div>
+        <hr>
+        <h3>example for computer code</h3>
+        <p> it explains the computer code to create a new file <kbd>ctrl+s</kbd></p>
+        <p> the europen currency is &euro;</p>
+        <p> example for html symbols &hearts;</p>
+        <P>Eiffel tower (&#128508;) is one of the wonders in world</P><br>
+        <h2 style="background-color:purple ; color: antiquewhite;"><center>worked on 30/11/26</center></h2><br>
+        <form autocomplete="on">
+            <label for="name">Enter Your Name :</label><br>
+            <input type="text" id="name" name="name" value="vini"><br>
+            <label for="email">Enter Your Mail Id :</label><br>
+            <input type="email" id="email" name="mail" value="example@gmail.com"><br>
+            <label for="favsub">choose your favorite programming language </label><br>
+            <input type="radio" id="python" name="favsub" value="PYTHON">
+            <label for="python">PYTHON</label><br>
+            <input type="radio" id="c++" name="favsub" value="c++">
+            <label for="c++">C++</label><br>
+            <input type="radio" id="java" name="favsub" value="java">
+            <label for="java">JAVA</label>
+            <hr>
+            <h3>form elements</h3>
+            <p>example for select attribute</p>
+            <label for="favsub">choose your favorite programming language </label><br><br>
+            <select id="favsub" name="favsub" size="2" multiple>
+                <option value="python">PYTHON</option>
+                <option value="c++">C++</option>
+                <option value="java">JAVA</option>
+                <option value="ruby" selected>RUBY</option>
+                <opyion value="linux">Linux</opyion>
+                <option value="js">Java Script</option>
+            </select><br><br>
+            <p>example for datalist:</p>
+            <input list="list">
+            <datalist id="list">
+                <option value="python">
+                <option value="c++">
+                <option value="java">
+                <option value="ruby" >
+                <option value="linux">
+                <option value="js">
+            </datalist><br><br>
+            <input type="submit" value="submit"><br><br>
+            <label for="feedback" >Enter your Feedback here!!!</label>
+            <br><br>
+            <textarea  name="feedback" rows="10" cols="30"></textarea>
+        </form>
+        <h3>CANVAS</h3>
+        <canvas id="my canvas" width="200" height="150" style="background-color: black; border: 2px solid white;"></canvas>
+        <br>
+        <h3>HTML MEDIAS</h3>
+        <p>video elements</p>
+        <video controls  width="200" autoplay loop>
+            <source src="344917.mp4" type="video/mp4" >
+        </video>
+    </body>
+</html>
