@@ -1,0 +1,78 @@
+*{
+    background-color:rebeccapurple;
+    background-image:url(https://static.vecteezy.com/system/resources/previews/075/471/812/non_2x/nature-wallpaper-nature-landscape-tranquil-mountain-lake-reflecting-snowy-peaks-at-dawn-free-photo.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+h1{
+    color:rgb(204, 125, 6);
+    text-align:center;
+    text-decoration:underline;
+    border-style:double;
+    border-color:yellow;
+}
+h2{
+    color:purple;
+    font-size: 20px;
+}
+#demo{
+    color:dimgray;
+    font-size: 20px;
+}
+.class{
+    color:blue;
+    font-size: 20px;
+
+}
+.background{
+    color: red;
+    opacity:0.5;
+}
+.border{
+    border: 2px solid black;
+    border-style:dashed;
+}
+.margin{
+    margin: 20px ;
+    color:red;
+    border:2px solid black;
+    border-style:solid;
+    border-radius: 10px;
+    padding:20px;
+}
+.outline{
+    border:2px solid black;
+    outline:5px solid red;
+    color:green;
+}
+.text{
+    color:magenta;
+    font-size: 20px;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-decoration-style: wavy;
+    text-transform: capitalize;
+    text-shadow: 5px 5px 2px black;
+}
+.font{
+    font-family: 'Brush Script MT', cursive;
+    font-size: 26px;
+    font-style: italic;
+    font-weight:normal;
+    color:purple;
+    text-align:center;
+    text-decoration:overline;
+}
+a{
+    color:white;
+    text-decoration:none;
+}
+a:hover{
+    color:rgb(230, 179, 230);
+    text-decoration:underline;
+}
+a:active{
+    color:yellow;
+}
