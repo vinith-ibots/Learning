@@ -1,0 +1,119 @@
+*{
+    background-color:burlywood;
+}
+h1{
+    text-align: center;
+    border:2px  black;
+    border-style:dotted;
+}
+h2{
+    color:black;
+    font-size:20px;
+}
+.pseudo{
+    color:aliceblue;
+}
+.pseudo::first-letter{
+    color:blue;
+}
+.pseudo::first-line{
+    color: blueviolet;
+}
+.pseudo::selection{
+    color:beige;
+    background-color: blueviolet;
+}
+.class:hover{
+    color:brown;
+}
+.class>p{
+    display: none;
+}
+.class:hover p{
+    display:inline;
+    color:blue;
+    background-color: beige ;
+}
+.pc>p:first-child{
+    color:beige;
+}
+.img{
+    height: 200px;
+    width:300px; 
+    opacity: 0.5;
+}
+.img:hover{
+    opacity:1.0;
+}
+ul{ 
+    list-style:none;
+    margin:0px;
+    padding:0px;
+    display: flex;
+    position:sticky;
+    top:0px;
+
+}
+ul li{
+    float:left;
+
+}
+ul li a{
+    display:re;
+    position:sticky;
+    top:0px;
+    color:yellow;
+    padding: 10px;
+    text-decoration: none;
+    background-color:dimgrey;
+}
+ul li a:hover{
+    color:bisque;
+    background-color:darkslategrey;
+}
+.dd{
+    position:relative;
+    font-size: 30px;
+    color:blueviolet;
+    border:2px solid white;
+    width:500px;
+    height:200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ddc{
+    display:none;
+    position:absolute;
+    top:120px;
+    color:blue;
+    font-size: 30px;
+    justify-content: center;
+    text-align: center;
+    place-content: center ;
+
+}
+.dd:hover .ddc{
+    display:flex;
+}
+.ddi{
+    width:100px;
+    height:100px;
+    position:relative;
+}
+.ddic{
+    display:none;
+    position:absolute;
+    width: 150px;
+    height: 200px;
+}
+.ddi:hover .ddic{
+    display:block;
+}
+[class^=att]{
+    color:darkmagenta;
+}
+form{
+    border-radius:5px;
+    background-color: thistle;
+}
