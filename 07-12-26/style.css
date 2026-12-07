@@ -1,0 +1,86 @@
+body{
+    counter-reset:topic;
+    font-size: 16px;
+}
+h2{
+    color:indigo;
+}
+h2::before{
+    counter-increment: topic;
+    content: "Topic" counter(topic) ":";
+}
+.corner{
+    height: 100px;
+    width:100px;
+    background-color:fuchsia;
+    border-radius: 20px 30px 15px 20px;
+    margin: 20px;
+}
+.corner1{
+    height: 100px;
+    width:100px;
+    background-color:fuchsia;
+    border-radius: 20px 30px 15px;
+    margin:20px;
+}
+.corner2{
+    height: 100px;
+    width:100px;
+    background-color:fuchsia;
+    border-radius: 20px 30px;
+    margin:20px;
+}
+.corner3{
+    height: 100px;
+    width:100px;
+    background-color:fuchsia;
+    border-radius: 20px;
+    margin:20px;
+}
+.elipse{
+  width: 200px;
+  height: 150px;
+  border-radius: 70px / 20px;
+  background:linear-gradient(180deg, red, yellow);
+  margin: 20px;
+}
+.oval{
+    width: 200px;
+    height: 150px;
+    border-radius:50%;
+    background:hotpink;
+    margin: 20px;
+}
+.circle{
+    width: 200px;
+    height: 200px;
+    border-radius:50%;
+    background:radial-gradient(red, yellow 10%, green);
+    margin: 20px;
+}
+.img{
+    width:200px;
+    height:50px;
+}
+.bimg{
+    border:50px solid transparent;
+    border-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaPUzHFG3A6sb8ptAmAOTqpKynGZpgvOq2BUtkm2zjdvCgYV0BVu9Izc0&s=10) 190 round ;
+}
+.mb{
+    border:2px solid purple;
+    height: 200px;
+    width:100%;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKtZentAS2DXNGTyFJMTzkCOmhjzWFjwXmaP4t_vP5TA&s=10);
+    background-position: right top;
+    background-repeat: no-repeat;
+    background-size: 200px 100px;
+}
+.mb>p{
+    color:blue;
+    width: 400px;
+    height: 100px;;
+}
+.color{
+    color:rgba(255,0,0,0.9);
+    background-color:rgba(255, 234, 43, 0.5);
+}

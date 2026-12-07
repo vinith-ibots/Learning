@@ -1,0 +1,55 @@
+body{
+    counter-reset:topic;
+    font-size: 16px;
+}
+h1{
+    text-align: center;
+    color:blueviolet
+}
+h2::before {
+  counter-increment:topic ;
+  content: "Topic " counter(topic) ": ";
+}
+.au{
+    font-size:16px;
+    padding:5px;
+    margin:10px;
+}
+.ru{
+    font-size:1.2em;
+}
+
+.inh{
+    font-size: 20px;
+    text-align:center;
+    text-decoration:overline;
+}
+.noin{
+    border:5px solid yellowgreen;
+}
+.specificity{
+    color:red;
+    background-color: burlywood;
+    text-align: center;
+    text-decoration:underline;
+}
+#speci{
+    color:violet;
+    background-color:purple;
+}
+.imp>p{
+    color:darkblue;
+    text-align: center;
+    font-size: medium;
+}
+.imp>p{
+    color:blueviolet !important;
+}
+.calc{
+    width:calc(400px - 10px);
+    height:calc(50px + 50px);
+    padding:calc(10px+10px);
+}
+.max{
+    font-size: max(16px,20px);
+}
