@@ -1,0 +1,101 @@
+body{
+    counter-reset:topic;
+}
+h1{
+    color:indigo;
+}
+h2::before{
+    counter-increment: topic;
+    content:"Topic" counter(topic)":";
+}
+.ct{
+    width:200px;
+    color:palegreen;
+    border:1px solid black;
+    white-space: nowrap; 
+    overflow:hidden;
+}
+.ct:hover{
+    overflow: visible;
+}
+.wm{
+    writing-mode: vertical-lr;
+    position: absolute;
+    right: 0px;
+}
+.trans{
+    width:100px;
+    height:100px;
+    background-color:yellow;
+    transform:translate(50px,10px);
+}
+.rotate{
+    width:100px;
+    height:100px;
+    background-color: blueviolet;
+    transform:rotate(40deg);
+    margin:50px;
+}
+.scalex{
+    width:100px;
+    height:100px;
+    background-color: aqua;
+    transform:scaleX(4);
+}
+.scaley{
+    width:100px;
+    height:50px;
+    background-color: aqua;
+    transform:scaleY(2);
+}
+.skew{
+    width:150px;
+    height:150px;
+    margin:20px;
+    background-color: yellowgreen;
+    transform:skew(10deg);
+}
+.matrix{
+    width:100px;
+    height:100px;
+    background-color:sienna;
+    transform:matrix(1,0.3,0,1,0,0)
+}
+.rx{
+    width:100px;
+    height:100px;
+    background-color: darkgrey;
+    transform: perspective(500px) rotateX(45deg);
+    border:1px solid black;
+    margin:30px;
+}
+.ry{
+    width:100px;
+    height: 100px;
+    background-color: chocolate;
+    margin: 20px;
+    transform: perspective(500px) rotateY(30deg);
+}
+.tra{
+    height:50px;
+    width:50px;
+    background-color: blue;
+    transition: width 2s, height 2s, background-color 2s;
+}
+.tra:hover{
+    width:100px;
+    height:100px;
+    background-color: blueviolet;
+}
+.tr{
+    width:50px;
+    height: 50px;
+    background-color: darkmagenta;
+    transition:width 2s;
+}
+.tr:hover{
+    width:100%;
+    background-color: hotpink;
+}
+
+
