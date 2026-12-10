@@ -1,0 +1,157 @@
+body{
+    counter-reset:topic;
+}
+h2::before{
+    counter-increment: topic;
+    content:"Topic" counter(topic)":";
+}
+.ani{
+    height:100px;
+    width:100%;
+    animation-name: bganimations;
+    animation-duration:2s;
+    animation-iteration-count: infinite;
+}
+@keyframes bganimations{
+    0%   {background-color:pink;}
+    25%  {background-color: hotpink;}
+    50%  {background-color:violet;}
+    100% {background-color:purple;}
+}
+.anim{
+    height:100px;
+    width:100px;
+    margin-top:250px;
+    position:absolute;
+    border-radius:50%;
+    animation-name:continuous;
+    animation-duration:2s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+}
+@keyframes continuous {
+    0%   {background-color:pink; top:0px; left:0px;}
+    25%  {background-color: hotpink; left:300px; top:0px;}
+    50%  {background-color:violet; left:300px; top:200px}
+    75%  {background-color:blueviolet; left:0px; top:200px}
+    100% {background-color:purple; left:0px; top:0px} 
+}
+.tt{
+    color:blueviolet;
+    position: relative;
+    cursor: pointer;
+    font-size: 24px;
+}
+.ttc{
+    position:absolute;
+    visibility:hidden;
+    display:inline-block;
+    background-color:burlywood;
+    font-size: 16px;
+}
+.tt:hover .ttc{
+    visibility: visible;
+}
+.dol{
+    width:200px;
+    height: 200px;
+    border-radius: 15px;
+    filter: blur(2px);
+}
+.doll{
+    width:200px;
+    height: 200px;
+    border-radius:50%;
+    filter: contrast(150%);
+}
+.dolp{
+    width:200px;
+    height: 200px; 
+    border:1px solid gray;
+    padding:5px ;
+    border: radius 5px;
+}
+.exoverlay{
+    position:relative;
+    width:500px;
+}
+.img{
+    display:block;
+    width: 500px;
+    height:400px;
+}
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  overflow: hidden;
+  width: 0;
+  height: 100%;
+  transition: .5s ease;
+}
+.content{
+  color:black;
+  font-size: 20px;
+  position: absolute;
+  overflow: hidden;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.exoverlay:hover .overlay{
+    width:50%;
+}
+.spider{
+    width: 400px;;
+    height: 400px;
+    filter: contrast(130%) blur(2px);
+}
+.spi{
+    width:150px;
+    height:150px;
+    clip-path: circle(45% );
+    float: left;
+    shape-outside:circle(55%);
+}
+.spide{
+    width:200px;
+    height: 200px;
+    object-fit:cover;
+    object-position:center;
+}
+/* .mask{
+    mask-image: url(https://images.seeklogo.com/logo-png/47/2/spider-man-logo-png_seeklogo-479036.png);
+    mask-image:no-repeat;
+    mask-position:center;
+}  */
+  button{
+    background-color: blueviolet;
+    color: beige;
+    padding:10px;
+    border-radius :50px;
+    border:2px solid blueviolet;
+  }
+  button:hover{
+    color:blueviolet;
+    background-color:white;
+    border:2px solid blueviolet;
+  }
+  /* }
+    .list{
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0px;
+}
+
+  .link li a{
+    display: block;
+    padding: 8px 12px;
+    text-decoration: none;
+    border: 1px solid gray;
+    color: black;  
+    margin: 0 4px;
+    border-radius: 5px;
+  } */
