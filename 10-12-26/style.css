@@ -121,11 +121,7 @@ h2::before{
     object-fit:cover;
     object-position:center;
 }
-/* .mask{
-    mask-image: url(https://images.seeklogo.com/logo-png/47/2/spider-man-logo-png_seeklogo-479036.png);
-    mask-image:no-repeat;
-    mask-position:center;
-}  */
+
   button{
     background-color: blueviolet;
     color: beige;
@@ -138,20 +134,4 @@ h2::before{
     background-color:white;
     border:2px solid blueviolet;
   }
-  /* }
-    .list{
-  display: flex;
-  justify-content: center;
-  list-style: none;
-  padding: 0px;
-}
-
-  .link li a{
-    display: block;
-    padding: 8px 12px;
-    text-decoration: none;
-    border: 1px solid gray;
-    color: black;  
-    margin: 0 4px;
-    border-radius: 5px;
-  } */
+ 

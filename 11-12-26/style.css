@@ -1,0 +1,176 @@
+ body{
+    counter-reset: topic;
+ }
+ h2::before{
+    counter-increment: topic;
+    content: "Topic"counter(topic)":";
+ }
+ h1{
+    text-align: center;
+    color:tomato;
+    border:2px solid black;
+    border-style:dashed;
+ }
+ .list{
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0px;
+}
+.list li a{
+    display: block;
+    padding: 8px 12px;
+    text-decoration: none;
+    border: 1px solid dimgrey;
+    color: black;  
+    margin: 0 4px;
+    border-radius: 10px;
+}
+.list li a:hover{
+    color:red;
+}
+.list li a:active{
+    background-color:yellowgreen;
+}
+.col{
+    column-count:3;
+    column-gap: 10px;
+}
+.spidy{
+    width:400px;
+    height:200px;
+    clip-path: rectangle(50%);
+}
+.col>h3{
+    column-span:all;
+    text-align: center;
+    font-size: 24px;
+    text-decoration: underline;
+}
+.resize{
+    width: 300px;
+    height:100px;
+    resize:both;
+    overflow:hidden;
+}
+:root{
+    --bg-color:violet;
+    --color:blueviolet;
+}
+.var{
+    color:var(--color);
+}
+.var .override{
+    --color:blue;
+    color:var(--color)
+}
+@property --property-color{
+    syntax: "<color>";
+    inherits:true;
+    initial-value: red;
+}
+@property --property-bgclr{
+    syntax: "<color>";
+    inherits:true;
+    initial-value: rgb(226, 151, 151);
+}
+.property{
+    color:var(--property-color);
+    background-color:var(--property-bgclr);
+}
+.ani{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    animation-name:animation;
+    animation-duration: 2s;
+    position:relative;
+    animation-iteration-count: infinite;
+    animation-direction:reverse;
+}
+@keyframes animation{
+    0% { background-color: blueviolet; top:0%; left:0%}
+    25%{background-color:red; top:0%;  left:200px;}
+    50%{background-color:violet; top:0%;  left:400px;}
+    75%{background-color: aqua;top:0%; left:600px }
+    100%{background-color:yellow; top:0%;  left:100%;}
+}
+.wob{
+    height:200px;
+    width:300px;
+    color:yellowgreen;
+    padding:30px;
+    border:2px solid purple;
+}
+.wb{
+    height:200px;
+    width:300px;
+    color:yellowgreen;
+    padding:30px;
+    border:2px solid purple;
+    box-sizing: border-box;
+}
+.fn{
+    width:calc(300px - 50px);
+    height:calc(200px - 50px);
+    color:var(--color);
+    background-color: rgb(226, 151, 151);
+    overflow:scroll;
+}
+@media screen and (min-width:480px){
+    body{
+        background-color: blueviolet;
+    }
+    h2{
+        color:black;
+    }
+    p{
+        color:bisque;
+    }
+}
+@media screen and (min-width:780px){
+    body{
+        background-color:orange;
+    }
+    h2{
+        color:yellow;
+    }
+    p{
+        color:whitesmoke;
+    }
+    div{
+        color:black;
+    }
+}
+@media screen and (min-width:1240px){
+    body{
+        background-color:pink;
+    }
+    h2{
+        color:black;
+    }
+    p{
+        color:bisque;
+    }
+    div{
+        color:darkmagenta;
+    }
+}
+.flex{
+    display: flex;
+    background-color: blueviolet; 
+    justify-content: center;
+}
+.flex a{
+    color:aliceblue;
+    text-decoration:none;
+    margin:10px;
+    padding:10px;
+} 
+.flex a:hover{
+    background-color: bisque;
+    color:blueviolet;
+}
+.flex:hover{
+    background-color: bisque;
+}
