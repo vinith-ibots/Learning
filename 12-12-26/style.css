@@ -21,8 +21,8 @@ h2{
     border: 2px solid mediumslateblue;
     border-radius: 50%;
     position:absolute;
-    left:0%;
-    top:0%;
+    left:10px;
+    top:5px;
 }
 .packages div>h2{
     text-decoration:none;
@@ -71,6 +71,7 @@ h2{
     width: 250px;
     height: 250px;
     border: 1px solid lightgray;
+    border-radius: 20px;
     perspective: 600px;
     margin-left: 100px;
 }
@@ -86,7 +87,8 @@ h2{
     height: 100%;
     width: 100%;
     backface-visibility: hidden;
-    background-color: steelblue;
+    background-color:slateblue;
+    border-radius: 20px;
 }
 .back-1{
     position: absolute;
@@ -99,6 +101,8 @@ h2{
     place-items:center;
     justify-content: center;
     font-size: 34px;
+    background-color:steelblue ;
+    border-radius: 20px;
 }
 .package-1:hover .card-1{
     transform: rotateY(180deg);
@@ -107,6 +111,7 @@ h2{
     width: 250px;
     height: 250px;
     border: 1px solid lightgray;
+    border-radius: 20px;
     perspective: 600px;
     margin-left: 50px;
 }
@@ -122,7 +127,8 @@ h2{
     height: 100%;
     width: 100%;
     backface-visibility: hidden;
-    background-color: steelblue;
+    background-color:slateblue;
+    border-radius: 20px;
 }
 .back-2{
     position: absolute;
@@ -135,6 +141,8 @@ h2{
     place-items:center;
     justify-content: center;
     font-size: 34px;
+    background-color:steelblue ;
+    border-radius: 20px;
 }
 .package-2:hover .card-2{
     transform: rotateY(180deg);
@@ -143,6 +151,7 @@ h2{
     width: 250px;
     height: 250px;
     border: 1px solid lightgray;
+    border-radius: 20px;
     perspective: 600px;
     margin-left: 50px;
 }
@@ -152,13 +161,15 @@ h2{
     position: relative;
     transition: transform 1s;
     transform-style: preserve-3d;
+    
 }
 .front-3{
     position: absolute;
     height: 100%;
     width: 100%;
     backface-visibility: hidden;
-    background-color: steelblue;
+    background-color: slateblue;
+    border-radius: 20px;
 }
 .back-3{
     position: absolute;
@@ -170,6 +181,8 @@ h2{
     place-items:center;
     justify-content: center;
     font-size: 34px;
+    border-radius: 20px;
+    background-color:steelblue ;
 }
 .package-3:hover .card-3{
     transform: rotateY(180deg);
@@ -186,7 +199,7 @@ h2{
     padding:2px;
 }
 section {
-    max-width: 550px;
+    width: 550px;
     margin: 50px auto;
     background: white;
     padding: 35px;
@@ -198,16 +211,10 @@ form {
     flex-direction: column;
     gap: 10px;
 }
-form br {
-    display: none;
-}
-
 label {
     font-size: 17px;
-    font-weight: 600;
     color:var(--primary-color);
 }
-
 input {
     width: 100%;
     padding: 13px;
@@ -219,7 +226,7 @@ input {
 }
 
 input:focus {
-    border-color:mediumslateblue;
+    border-color:#2675f5;
     box-shadow: 0 0 6px rgba(38,117,245,0.2);
 }
 
@@ -259,10 +266,10 @@ button:hover {
 .footer>p{
     display: flex;
     place-items: center;
-    position:relative;
-    left:40%;
+    justify-content:center;
 }
 * {
+
   box-sizing: border-box;
 }
 .container{
@@ -272,6 +279,7 @@ button:hover {
     'navbar'
     'main'
     'footer'
+    'footer-1'
 }
 @media (width>=1024px){
     .grid-container{
@@ -280,6 +288,7 @@ button:hover {
         'navbar'
         'main'
         'footer'
+        'footer-1'
     }
 }
 @media (width>=768px){
@@ -289,6 +298,7 @@ button:hover {
         'navbar'
         'main'
         'footer'
+        'footer-1'
     }
 }
 @media (width>=480px){
@@ -300,7 +310,351 @@ button:hover {
         'places'
         'packages'
         'footer'
+        'footer-1'
     }
+}
+.dubai{
+  position: relative;
+  width:300PX;
+}
+
+.dimg{
+  display: block;
+  width: 300px;;
+  height: 300PX;
+  object-fit: fill;
+  border:1px solid gray;
+  padding:5px;
+  border-radius: 20px;
+}
+
+.dover{
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  background-color:slateblue;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+  height: 0;
+  transition: .5s ease;
+}
+
+.dubai:hover .dover{
+  bottom: 0;
+  height: 100%;
+  width: auto ;
+}
+
+.dcontent{ 
+  color: white;
+  font-size: 16px;
+  position: absolute;
+  overflow: hidden;
+  top: 50%;
+  left: 40%;
+  transform: translate(-50%, -50%);
+}
+.dubai h3{
+    text-align: center;
+    font-size :34px ;
+    font-variant: small-caps;
+    border:1px solid black;
+    border-style: dashed;
+}
+.eygpt{
+  position: relative;
+  width:300PX;
+}
+
+.eimg{
+  display: block;
+  width: 300px;;
+  height: 300PX;
+  object-fit: fill;
+  border:1px solid gray;
+  padding:5px;
+  border-radius: 20px;
+}
+
+.eover{
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  background-color:slateblue;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+  height: 0;
+  transition: .5s ease;
+}
+
+.eygpt:hover .eover{
+  bottom: 0;
+  height: 100%;
+}
+
+.econtent{ 
+  color: white;
+  font-size: 16px;
+  position: absolute;
+  overflow: hidden;
+  top: 50%;
+  left: 40%;
+  transform: translate(-50%, -50%);
+}
+.eygpt h3{
+    text-align: center;
+    font-size :34px ;
+    font-variant: small-caps;
+    border:1px solid black;
+    border-style: dashed;
+}
+.china{
+  position: relative;
+  width:300PX;
+}
+
+.cimg{
+  display: block;
+  width: 300px;;
+  height: 300PX;
+  object-fit: fill;
+  border:1px solid gray;
+  padding:5px;
+  border-radius: 20px;
+}
+
+.cover{
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  background-color:slateblue;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+  height: 0;
+  transition: .5s ease;
+}
+
+.china:hover .cover{
+  bottom: 0;
+  height: 100%;
+}
+
+.ccontent{ 
+  color: white;
+  font-size: 16px;
+  position: absolute;
+  overflow: hidden;
+  top: 60%;
+  left: 40%;
+  transform: translate(-50%, -50%);
+}
+.china h3{
+    text-align: center;
+    font-size :34px ;
+    font-variant: small-caps;
+    border:1px solid black;
+    border-style: dashed;
+}
+.america{
+  position: relative;
+  width:300px;
+  margin-top: 50px;
+}
+
+.aimg{
+  display: block;
+  width: 300px;;
+  height: 300px;
+  object-fit: fill;
+  border:1px solid gray;
+  padding:5px;
+  border-radius: 20px;
+}
+
+.aover{
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  background-color:slateblue;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+  height: 0;
+  transition: .5s ease;
+}
+
+.america:hover .aover{
+  bottom: 0;
+  height: 100%;
+}
+
+.acontent{ 
+  color: white;
+  font-size: 16px;
+  position: absolute;
+  overflow: hidden;
+  top: 60%;
+  left: 40%;
+  transform: translate(-50%, -50%);
+}
+.america h3{
+    text-align: center;
+    font-size :34px ;
+    font-variant: small-caps;
+    border:1px solid black;
+    border-style: dashed;
+}
+.singapore{
+  position: relative;
+  width:300px;
+  margin-top: 50px;
+}
+
+.simg{
+  display: block;
+  width: 300px;;
+  height: 300px;
+  object-fit: fill;
+  border:1px solid gray;
+  padding:5px;
+  border-radius: 20px;
+}
+
+.sover{
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  background-color:slateblue;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+  height: 0;
+  transition: .5s ease;
+}
+
+.singapore:hover .sover{
+  bottom: 0;
+  height: 100%;
+}
+
+.scontent{ 
+  color: white;
+  font-size: 16px;
+  position: absolute;
+  overflow: hidden;
+  top: 60%;
+  left: 40%;
+  transform: translate(-50%, -50%);
+}
+.singapore h3{
+    text-align: center;
+    font-size :34px ;
+    font-variant: small-caps;
+    border:1px solid black;
+    border-style: dashed;
+}
+.switerland{
+  position: relative;
+  width:300px;
+  margin-top: 50px;
+}
+
+.wimg{
+  display: block;
+  width: 300px;;
+  height: 300px;
+  object-fit: fill;
+  border:1px solid gray;
+  padding:5px;
+  border-radius: 20px;
+}
+
+.wover{
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  background-color:slateblue;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+  height: 0;
+  transition: .5s ease;
+}
+
+.switerland:hover .wover{
+  bottom: 0;
+  height: 100%;
+}
+
+.wcontent{ 
+  color: white;
+  font-size: 16px;
+  position: absolute;
+  overflow: hidden;
+  top: 60%;
+  left: 40%;
+  transform: translate(-50%, -50%);
+}
+.switerland h3{
+    text-align: center;
+    font-size :34px ;
+    font-variant: small-caps;
+    border:1px solid black;
+    border-style: dashed;
+}
+
+.others{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    column-gap: 40px;
+    margin-left: 80px;
+}
+.footer-1>ul{
+    list-style:none;
+    display: flex;
+    flex-direction:row;
+}
+.footer-1 li>a{
+     text-decoration: none;
+     padding:20px;
+     color:blueviolet;
+}
+.copy{
+    text-align:right;
+}
+.footer-1 a:hover{
+    color:navy;
+    text-decoration: underline;
+}
+.ani{
+    width:50px;
+    height: 2px;
+    animation-name:animation;
+    animation-duration: 2s;
+    position:relative;
+    animation-iteration-count: infinite;
+}
+@keyframes animation{
+    0% { background-color: blueviolet; top:0%; left:0px}
+    10%{background-color:red; top:0%;  left:10%;}
+    20%{background-color:yellow; top:0%;  left:20%;}
+    30%{background-color:orange; top:0%;  left:30%;}
+    40%{background-color:purple; top:0%;  left:40%;}
+    50%{background-color:blue; top:0%;  left:50%;}
+    60%{background-color:orangered; top:0%;  left:60%;}
+    70%{background-color:aqua; top:0%;  left:70%;}
+    80%{background-color:tomato; top:0%;  left:80%;}
+    90%{background-color:saddlebrown; top:0%;  left:90%;}
+    100%{background-color:blueviolet; top:0%;  left:95%;}
 }
 
 
