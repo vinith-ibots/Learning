@@ -1,0 +1,159 @@
+
+h1{
+    text-align: center;
+}
+*{
+    box-sizing: border-box;
+}
+.flexbox{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+    background-color: burlywood;
+    height: 200px;
+    align-items:flex-end;
+    grid-area:flexbox;
+}
+.flexbox>a{
+    padding:20px;
+    text-decoration: none;
+    color:black;
+    border:1px solid blueviolet;
+    border-radius: 10px;
+    margin:10px;
+}
+
+a:visited{
+    color: black;
+}
+.flexbox>a:hover{
+    color:blueviolet;
+    border:1px solid black;
+}
+img{
+    width:500px;
+    height: 400px;
+    padding: 5px;
+    border-radius: 30px;
+    border:1px solid black;
+    margin-left:50px;
+}  
+.grid{
+    display: grid;
+    grid-template-columns:1fr 1fr ;
+    column-gap:30px;
+    row-gap: 40px;
+    justify-content: space-evenly;
+    grid-area:grid;
+}
+.h-1{
+    grid-area: h1;
+}
+.h-2{
+    grid-area: h2;
+}
+
+@media screen and (max-width: 1024px) {
+
+    .flexbox {
+        flex-wrap: wrap;
+        height: auto;
+        justify-content: center;
+        align-items: center;
+        padding: 15px;
+    }
+
+    .flexbox > a {
+        padding: 15px;
+        margin: 8px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    img {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 21px;
+        text-align: center;
+    }
+
+    .flexbox {
+        flex-direction: row;
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+    }
+
+    .flexbox > a {
+        padding: 12px;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+        padding: 4px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    .flexbox {
+        flex-direction: column;
+        align-items: stretch;
+        height: auto;
+    }
+
+    .flexbox > a {
+        text-align: center;
+        padding: 12px;
+        margin: 5px 0;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0;
+        border-radius: 15px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+}
