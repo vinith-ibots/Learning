@@ -24,7 +24,7 @@ let a = 2;
 do {
     document.getElementById("demo2").innerHTML +="The even number is: " + a + "<br>";
         a += 2;
-} while (a <= 0);
+} while (a <= 10);
 }
 
 //break

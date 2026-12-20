@@ -91,7 +91,7 @@ document.getElementById("demo").innerHTML = language; }
 {
     let a = 10;
     let b = 5;
-    let operator = "-";
+    let operator = "&";
 
     let result;
 
