@@ -46,7 +46,7 @@
     document.getElementById("demo2").innerHTML+=text.includes("works")+"<br>";
 
     //stars with
-    document.getElementById("demo2").innerHTML+=text.startsWith("works")+"<br>";
+    document.getElementById("demo2").innerHTML+=text.startsWith("Ibots")+"<br>";
     
 }
 // {
