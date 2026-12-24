@@ -38,7 +38,7 @@ function countdown() {
     }, 1000);
 }
 function myDisplayer(message) {
-    document.getElementById("demo3").innerHTML += message+"<br>";
+    document.getElementById("demo3").innerHTML = message+"<br>";
 }
 }
 {
@@ -59,6 +59,7 @@ function myDisplayer(message) {
      a.third_item="cpu";
      a.fourth_item="mouse";
      a.fifth_item="keyboard";
+
      document.getElementById("demo4").innerHTML+="The first item in the list is:"+a.first_item +"<br>" ;
 
      //object method
@@ -110,7 +111,8 @@ let v="vinith";
 {
     //new date
     let x= new Date();
-    document.getElementById("demo6").innerHTML = x;
+    
+    document.getElementById("demo6").innerHTML = x.getFu();
 }
 {
     //array
