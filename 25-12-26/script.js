@@ -44,7 +44,7 @@
         "Null: " + salary + "<br>" +
         "BigInt: " + bigNumber + "<br>" +
         "Symbol: " + id.toString() + "<br>" +
-        "Object: " + student.name + "<br>" +
+        "Object: " + student.studname + "<br>" +
         "Array: " + fruits + "<br>" +
         "Function: " + greet()+ "<br>";
         
