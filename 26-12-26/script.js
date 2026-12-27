@@ -29,10 +29,10 @@
     let pass = document.getElementById("password").value;
 
     if (name == "" || pass == "") {
-        document.getElementById("demo3  ").innerHTML ="Please fill all fields";
+        document.getElementById("demo2 ").innerHTML ="Please fill all fields";
     }
     else {
-        document.getElementById("demo3").innerHTML ="Login Successful";
+        document.getElementById("demo2").innerHTML ="Login Successful";
     }
 });
 }
