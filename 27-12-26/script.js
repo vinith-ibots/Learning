@@ -41,15 +41,9 @@ document.ondragstart = function() {
     document.getElementById("demo").innerHTML = "Dragging Started";
 };
 
-//Drop
-document.ondrop = function(event) {
-    event.preventDefault();
-    document.getElementById("demo").innerHTML = "Element Dropped";
-};
-
-//mouse position
-document.onmousemove = function(event) {
-    document.getElementById("demo1").innerHTML =
-    "X Position: " + event.clientX +
-    "<br>Y Position: " + event.clientY;
-};
+// //mouse position
+// document.onmousemove = function(event) {
+//     document.getElementById("demo1").innerHTML =
+//     "X Position: " + event.clientX +
+//     "<br>Y Position: " + event.clientY;
+// };
